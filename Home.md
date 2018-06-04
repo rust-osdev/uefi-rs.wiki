@@ -1,0 +1,1 @@
+Welcome to the wiki! The objective of the `uefi-rs` project is to encourage developers to create [UEFI](http://www.uefi.org/) apps using [Rust](https://www.rust-lang.org/)!
